@@ -1,0 +1,148 @@
+{
+  "termos": [
+    {
+      "number": "01 / CANAL",
+      "category": "Canal físico",
+      "title": "Largura de banda",
+      "search": "largura de banda bandwidth capacidade frequências",
+      "illustration": "<svg viewbox=\"0 0 240 104\"><path d=\"M18 82H224M18 82V12\" stroke=\"#57718a\"></path><path d=\"M20 70 Q40 10 60 70 T100 70 T140 70 T180 70 T220 70\" fill=\"none\" stroke=\"#57e3e1\" stroke-width=\"2\"></path><path d=\"M20 45 Q40 20 60 45 T100 45 T140 45 T180 45 T220 45\" fill=\"none\" stroke=\"#7ca8ff\" stroke-width=\"2\"></path><path d=\"M35 16V88M205 16V88\" stroke=\"#ff8eaa\" stroke-dasharray=\"3 4\"></path><text fill=\"#a9bdd2\" font-size=\"9\" text-anchor=\"middle\" x=\"120\" y=\"98\">faixa de frequências</text></svg>",
+      "definition": "Intervalo de frequências que um canal consegue transportar. Em geral, uma maior largura de banda permite transportar mais informação.",
+      "comparison": "<b>Não confundir:</b> largura de banda é capacidade teórica; débito é a quantidade efetivamente transmitida por segundo."
+    },
+    {
+      "number": "02 / CANAL",
+      "category": "Canal físico",
+      "title": "Débito (taxa de transmissão)",
+      "search": "débito taxa transferência throughput bits por segundo",
+      "illustration": "<svg viewbox=\"0 0 240 104\"><g fill=\"#57e3e1\"><rect height=\"24\" rx=\"3\" width=\"17\" x=\"24\" y=\"59\"></rect><rect height=\"35\" rx=\"3\" width=\"17\" x=\"50\" y=\"48\"></rect><rect height=\"49\" rx=\"3\" width=\"17\" x=\"76\" y=\"34\"></rect><rect height=\"40\" rx=\"3\" width=\"17\" x=\"102\" y=\"43\"></rect><rect height=\"61\" rx=\"3\" width=\"17\" x=\"128\" y=\"22\"></rect><rect height=\"69\" rx=\"3\" width=\"17\" x=\"154\" y=\"14\"></rect><rect height=\"54\" rx=\"3\" width=\"17\" x=\"180\" y=\"29\"></rect></g><path d=\"M15 84H220\" stroke=\"#57718a\"></path><text fill=\"#a9bdd2\" font-size=\"9\" text-anchor=\"middle\" x=\"120\" y=\"98\">bits por segundo (bit/s)</text></svg>",
+      "definition": "Quantidade de dados que é transmitida num segundo. Mede-se em bit/s, kbit/s, Mbit/s ou Gbit/s.",
+      "comparison": "<b>Não confundir:</b> um canal pode ter grande largura de banda, mas o débito real ser menor devido a interferências ou congestionamento."
+    },
+    {
+      "number": "03 / CANAL",
+      "category": "Canal físico",
+      "title": "Latência",
+      "search": "latência atraso tempo viagem pacote",
+      "illustration": "<svg viewbox=\"0 0 240 104\"><path d=\"M20 52H220\" stroke=\"#57718a\" stroke-width=\"3\"></path><circle cx=\"35\" cy=\"52\" fill=\"#57e3e1\" r=\"9\"></circle><circle cx=\"205\" cy=\"52\" fill=\"#7ca8ff\" r=\"9\"></circle><path d=\"M45 32H195M45 27V37M195 27V37\" stroke=\"#ff8eaa\" stroke-width=\"2\"></path><text fill=\"#ff8eaa\" font-size=\"11\" text-anchor=\"middle\" x=\"120\" y=\"20\">tempo de espera</text><text fill=\"#a9bdd2\" font-size=\"9\" text-anchor=\"middle\" x=\"35\" y=\"77\">envio</text><text fill=\"#a9bdd2\" font-size=\"9\" text-anchor=\"middle\" x=\"205\" y=\"77\">chegada</text></svg>",
+      "definition": "Tempo que os dados demoram a ir do emissor ao recetor. Normalmente é medido em milissegundos (ms).",
+      "comparison": "<b>Não confundir:</b> latência é o atraso; jitter é a variação desse atraso ao longo do tempo."
+    },
+    {
+      "number": "04 / CANAL",
+      "category": "Canal físico",
+      "title": "Jitter",
+      "search": "jitter variação latência atraso irregular",
+      "illustration": "<svg viewbox=\"0 0 240 104\"><path d=\"M18 76H222\" stroke=\"#57718a\"></path><g fill=\"#57e3e1\"><rect height=\"41\" rx=\"3\" width=\"20\" x=\"28\" y=\"35\"></rect><rect height=\"41\" rx=\"3\" width=\"20\" x=\"77\" y=\"35\"></rect><rect height=\"41\" rx=\"3\" width=\"20\" x=\"126\" y=\"35\"></rect><rect height=\"41\" rx=\"3\" width=\"20\" x=\"175\" y=\"35\"></rect></g><path d=\"M38 22H87M87 22L136 12M136 12L185 27\" stroke=\"#ff8eaa\" stroke-dasharray=\"4 3\" stroke-width=\"2\"></path><text fill=\"#a9bdd2\" font-size=\"9\" text-anchor=\"middle\" x=\"120\" y=\"96\">intervalos irregulares</text></svg>",
+      "definition": "Variação do tempo de chegada dos pacotes. Um jitter elevado pode causar falhas no áudio e no vídeo em tempo real.",
+      "comparison": "<b>Não confundir:</b> uma latência alta é um atraso grande; jitter alto significa que o atraso muda muito."
+    },
+    {
+      "number": "05 / SINAL",
+      "category": "Qualidade do sinal",
+      "title": "Atenuação",
+      "search": "atenuação perda amplitude sinal distância",
+      "illustration": "<svg viewbox=\"0 0 240 104\"><path d=\"M12 52H228\" stroke=\"#57718a\"></path><path d=\"M12 52 Q20 8 28 52 T44 52 T60 52 T76 52 T92 52 T108 52 T124 52 T140 52 T156 52 T172 52 T188 52 T204 52 T220 52\" fill=\"none\" stroke=\"#57e3e1\" stroke-width=\"2.5\"></path><path d=\"M12 52 Q20 34 28 52 T44 52 T60 52 T76 52 T92 52 T108 52 T124 52 T140 52 T156 52 T172 52 T188 52 T204 52 T220 52\" fill=\"none\" stroke=\"#ff8eaa\" stroke-width=\"2.5\"></path><text fill=\"#57e3e1\" font-size=\"9\" x=\"55\" y=\"17\">antes</text><text fill=\"#ff8eaa\" font-size=\"9\" x=\"174\" y=\"38\">depois</text></svg>",
+      "definition": "Diminuição da intensidade ou amplitude do sinal à medida que percorre o canal, por exemplo devido à distância.",
+      "comparison": "<b>Não confundir:</b> atenuação reduz a amplitude; distorção altera a forma do sinal."
+    },
+    {
+      "number": "06 / SINAL",
+      "category": "Qualidade do sinal",
+      "title": "Distorção",
+      "search": "distorção forma onda sinal alterado",
+      "illustration": "<svg viewbox=\"0 0 240 104\"><path d=\"M12 52H228\" stroke=\"#57718a\"></path><path d=\"M12 52 Q22 12 32 52 T52 52 T72 52 T92 52 T112 52 T132 52 T152 52 T172 52 T192 52 T212 52 T232 52\" fill=\"none\" stroke=\"#57e3e1\" stroke-dasharray=\"4 3\" stroke-width=\"2\"></path><path d=\"M12 52 Q20 8 32 42 T52 63 Q65 72 72 40 T92 26 Q104 23 112 53 T132 76 Q145 84 152 50 T172 22 Q186 15 192 53 T212 69 T232 52\" fill=\"none\" stroke=\"#ff8eaa\" stroke-width=\"2.5\"></path></svg>",
+      "definition": "Alteração da forma original do sinal durante a transmissão. Pode dificultar a interpretação correta dos dados.",
+      "comparison": "<b>Não confundir:</b> a onda pode manter a forma e ficar apenas mais fraca (atenuação), ou mudar de forma (distorção)."
+    },
+    {
+      "number": "07 / SINAL",
+      "category": "Qualidade do sinal",
+      "title": "Ruído",
+      "search": "ruído interferência sinal perturbação",
+      "illustration": "<svg viewbox=\"0 0 240 104\"><path d=\"M10 52H230\" stroke=\"#57718a\"></path><path d=\"M10 52 Q20 15 30 52 T50 52 T70 52 T90 52 T110 52 T130 52 T150 52 T170 52 T190 52 T210 52 T230 52\" fill=\"none\" stroke=\"#57e3e1\" stroke-width=\"2.5\"></path><path d=\"M10 40L18 60 26 28 34 68 42 35 50 63 58 25 66 70 74 43 82 58 90 20 98 74 106 34 114 64 122 26 130 70 138 38 146 61 154 22 162 73 170 32 178 64 186 26 194 72 202 37 210 61 218 30 230 55\" fill=\"none\" opacity=\".9\" stroke=\"#ff8eaa\" stroke-width=\"1.5\"></path></svg>",
+      "definition": "Sinal indesejado que se mistura com o sinal útil e pode provocar erros na receção dos dados.",
+      "comparison": "<b>Não confundir:</b> ruído é uma perturbação indesejada; a interferência é uma perturbação causada, por exemplo, por outros sinais ou equipamentos."
+    },
+    {
+      "number": "08 / SINAL",
+      "category": "Qualidade do sinal",
+      "title": "Relação sinal/ruído (SNR)",
+      "search": "relação sinal ruído SNR qualidade",
+      "illustration": "<svg viewbox=\"0 0 240 104\"><rect fill=\"#173c55\" height=\"64\" rx=\"8\" width=\"88\" x=\"20\" y=\"20\"></rect><rect fill=\"#382b43\" height=\"64\" rx=\"8\" width=\"88\" x=\"132\" y=\"20\"></rect><path d=\"M28 52 Q38 25 48 52 T68 52 T88 52 T100 52\" fill=\"none\" stroke=\"#57e3e1\" stroke-width=\"2.5\"></path><path d=\"M140 52L148 40 156 62 164 43 172 58 180 37 188 63 196 45 204 57 212 49\" fill=\"none\" stroke=\"#ff8eaa\" stroke-width=\"2\"></path><text fill=\"#57e3e1\" font-size=\"9\" text-anchor=\"middle\" x=\"64\" y=\"14\">sinal útil</text><text fill=\"#ff8eaa\" font-size=\"9\" text-anchor=\"middle\" x=\"176\" y=\"14\">ruído</text></svg>",
+      "definition": "Comparação entre a potência do sinal útil e a potência do ruído. Uma SNR mais elevada indica, geralmente, melhor qualidade.",
+      "comparison": ""
+    },
+    {
+      "number": "09 / SINAL",
+      "category": "Qualidade do sinal",
+      "title": "Amplitude",
+      "search": "amplitude altura onda intensidade",
+      "illustration": "<svg viewbox=\"0 0 240 104\"><path d=\"M12 52H228\" stroke=\"#57718a\"></path><path d=\"M20 52 Q40 10 60 52 T100 52 T140 52 T180 52 T220 52\" fill=\"none\" stroke=\"#57e3e1\" stroke-width=\"2.5\"></path><path d=\"M40 52V12M35 12H45M35 52H45\" stroke=\"#ff8eaa\" stroke-width=\"2\"></path><text fill=\"#ff8eaa\" font-size=\"9\" x=\"54\" y=\"17\">amplitude</text></svg>",
+      "definition": "Valor máximo do afastamento de uma onda em relação à sua posição de equilíbrio. Está relacionada com a intensidade do sinal.",
+      "comparison": ""
+    },
+    {
+      "number": "10 / SINAL",
+      "category": "Qualidade do sinal",
+      "title": "Frequência",
+      "search": "frequência ciclos hertz onda",
+      "illustration": "<svg viewbox=\"0 0 240 104\"><path d=\"M12 52H228\" stroke=\"#57718a\"></path><path d=\"M12 52 Q22 12 32 52 T52 52 T72 52 T92 52 T112 52 T132 52 T152 52 T172 52 T192 52 T212 52 T232 52\" fill=\"none\" stroke=\"#7ca8ff\" stroke-width=\"2\"></path><path d=\"M12 52 Q16 12 20 52 T28 52 T36 52 T44 52 T52 52 T60 52 T68 52 T76 52 T84 52 T92 52 T100 52 T108 52 T116 52 T124 52 T132 52 T140 52 T148 52 T156 52 T164 52 T172 52 T180 52 T188 52 T196 52 T204 52 T212 52 T220 52 T228 52\" fill=\"none\" stroke=\"#57e3e1\" stroke-width=\"2.2\"></path><text fill=\"#7ca8ff\" font-size=\"9\" x=\"42\" y=\"16\">menor</text><text fill=\"#57e3e1\" font-size=\"9\" x=\"164\" y=\"16\">maior</text></svg>",
+      "definition": "Número de ciclos de uma onda por segundo. Mede-se em hertz (Hz). Quanto maior a frequência, mais ciclos ocorrem por segundo.",
+      "comparison": "<b>Não confundir:</b> amplitude é a altura da onda; frequência é quantas vezes se repete por segundo."
+    },
+    {
+      "number": "11 / MODO",
+      "category": "Modo de transmissão",
+      "title": "Simplex",
+      "search": "simplex unidirecional sentido comunicação",
+      "illustration": "<svg viewbox=\"0 0 240 104\"><rect fill=\"#173c55\" height=\"44\" rx=\"9\" stroke=\"#57e3e1\" width=\"66\" x=\"12\" y=\"30\"></rect><rect fill=\"#173c55\" height=\"44\" rx=\"9\" stroke=\"#7ca8ff\" width=\"66\" x=\"162\" y=\"30\"></rect><path d=\"M82 52H156M148 44L158 52 148 60\" fill=\"none\" stroke=\"#57e3e1\" stroke-width=\"3\"></path><text fill=\"#edf5ff\" font-size=\"10\" text-anchor=\"middle\" x=\"45\" y=\"56\">A</text><text fill=\"#edf5ff\" font-size=\"10\" text-anchor=\"middle\" x=\"195\" y=\"56\">B</text><text fill=\"#a9bdd2\" font-size=\"9\" text-anchor=\"middle\" x=\"120\" y=\"91\">um só sentido</text></svg>",
+      "definition": "Transmissão em que a informação circula apenas num sentido: de A para B, sem retorno pelo mesmo canal.",
+      "comparison": "<b>Exemplo:</b> uma emissão de rádio tradicional."
+    },
+    {
+      "number": "12 / MODO",
+      "category": "Modo de transmissão",
+      "title": "Half-duplex",
+      "search": "half duplex semi duplex dois sentidos alternado",
+      "illustration": "<svg viewbox=\"0 0 240 104\"><rect fill=\"#173c55\" height=\"44\" rx=\"9\" stroke=\"#57e3e1\" width=\"66\" x=\"12\" y=\"30\"></rect><rect fill=\"#173c55\" height=\"44\" rx=\"9\" stroke=\"#7ca8ff\" width=\"66\" x=\"162\" y=\"30\"></rect><path d=\"M82 40H156M148 33L158 40 148 47\" fill=\"none\" stroke=\"#57e3e1\" stroke-width=\"3\"></path><path d=\"M158 64H84M92 57L82 64 92 71\" fill=\"none\" stroke=\"#ff8eaa\" stroke-width=\"3\"></path><text fill=\"#edf5ff\" font-size=\"10\" text-anchor=\"middle\" x=\"45\" y=\"56\">A</text><text fill=\"#edf5ff\" font-size=\"10\" text-anchor=\"middle\" x=\"195\" y=\"56\">B</text><text fill=\"#a9bdd2\" font-size=\"9\" text-anchor=\"middle\" x=\"120\" y=\"94\">um sentido de cada vez</text></svg>",
+      "definition": "Permite transmitir nos dois sentidos, mas não ao mesmo tempo. Os dispositivos alternam entre enviar e receber.",
+      "comparison": "<b>Exemplo:</b> walkie-talkies."
+    },
+    {
+      "number": "13 / MODO",
+      "category": "Modo de transmissão",
+      "title": "Full-duplex",
+      "search": "full duplex duplex simultâneo dois sentidos",
+      "illustration": "<svg viewbox=\"0 0 240 104\"><rect fill=\"#173c55\" height=\"44\" rx=\"9\" stroke=\"#57e3e1\" width=\"66\" x=\"12\" y=\"30\"></rect><rect fill=\"#173c55\" height=\"44\" rx=\"9\" stroke=\"#7ca8ff\" width=\"66\" x=\"162\" y=\"30\"></rect><path d=\"M82 40H156M148 33L158 40 148 47\" fill=\"none\" stroke=\"#57e3e1\" stroke-width=\"3\"></path><path d=\"M158 64H84M92 57L82 64 92 71\" fill=\"none\" stroke=\"#7ca8ff\" stroke-width=\"3\"></path><text fill=\"#edf5ff\" font-size=\"10\" text-anchor=\"middle\" x=\"45\" y=\"56\">A</text><text fill=\"#edf5ff\" font-size=\"10\" text-anchor=\"middle\" x=\"195\" y=\"56\">B</text><text fill=\"#a9bdd2\" font-size=\"9\" text-anchor=\"middle\" x=\"120\" y=\"94\">dois sentidos ao mesmo tempo</text></svg>",
+      "definition": "Permite enviar e receber informação simultaneamente entre dois dispositivos.",
+      "comparison": "<b>Exemplo:</b> uma chamada telefónica em que ambas as pessoas podem falar e ouvir ao mesmo tempo."
+    },
+    {
+      "number": "14 / MODO",
+      "category": "Modo de transmissão",
+      "title": "Transmissão em série",
+      "search": "série serial bits sequencial um após outro",
+      "illustration": "<svg viewbox=\"0 0 240 104\"><path d=\"M20 52H220M210 44L222 52 210 60\" fill=\"none\" stroke=\"#57e3e1\" stroke-width=\"2.5\"></path><g fill=\"#57e3e1\"><rect height=\"32\" rx=\"4\" width=\"20\" x=\"30\" y=\"36\"></rect><rect height=\"32\" rx=\"4\" width=\"20\" x=\"72\" y=\"36\"></rect><rect height=\"32\" rx=\"4\" width=\"20\" x=\"114\" y=\"36\"></rect><rect height=\"32\" rx=\"4\" width=\"20\" x=\"156\" y=\"36\"></rect></g><text fill=\"#071321\" font-size=\"10\" text-anchor=\"middle\" x=\"40\" y=\"57\">1</text><text fill=\"#071321\" font-size=\"10\" text-anchor=\"middle\" x=\"82\" y=\"57\">0</text><text fill=\"#071321\" font-size=\"10\" text-anchor=\"middle\" x=\"124\" y=\"57\">1</text><text fill=\"#071321\" font-size=\"10\" text-anchor=\"middle\" x=\"166\" y=\"57\">1</text><text fill=\"#a9bdd2\" font-size=\"9\" text-anchor=\"middle\" x=\"120\" y=\"91\">um bit de cada vez</text></svg>",
+      "definition": "Os bits são enviados sequencialmente, um após outro, pelo mesmo canal ou linha de comunicação.",
+      "comparison": "<b>Exemplo:</b> comunicação USB e Ethernet."
+    },
+    {
+      "number": "15 / MODO",
+      "category": "Modo de transmissão",
+      "title": "Transmissão em paralelo",
+      "search": "paralelo bits simultaneamente várias linhas",
+      "illustration": "<svg viewbox=\"0 0 240 104\"><g stroke=\"#57718a\" stroke-width=\"2\"><path d=\"M20 24H220M20 42H220M20 60H220M20 78H220\"></path></g><g fill=\"#7ca8ff\"><rect height=\"14\" rx=\"3\" width=\"20\" x=\"40\" y=\"17\"></rect><rect height=\"14\" rx=\"3\" width=\"20\" x=\"40\" y=\"35\"></rect><rect height=\"14\" rx=\"3\" width=\"20\" x=\"40\" y=\"53\"></rect><rect height=\"14\" rx=\"3\" width=\"20\" x=\"40\" y=\"71\"></rect></g><path d=\"M65 24H210M65 42H210M65 60H210M65 78H210\" stroke=\"#57e3e1\" stroke-dasharray=\"5 4\" stroke-width=\"2\"></path><text fill=\"#a9bdd2\" font-size=\"9\" text-anchor=\"middle\" x=\"120\" y=\"98\">vários bits ao mesmo tempo</text></svg>",
+      "definition": "Vários bits são transmitidos simultaneamente através de várias linhas ou canais em paralelo.",
+      "comparison": "<b>Não confundir:</b> série usa uma sequência num canal; paralelo envia vários bits ao mesmo tempo em várias linhas."
+    },
+    {
+      "number": "16 / CANAL",
+      "category": "Canal físico",
+      "title": "Meio de transmissão",
+      "search": "meio canal guiado não guiado cabo fibra rádio",
+      "illustration": "<svg viewbox=\"0 0 240 104\"><path d=\"M20 70H105\" stroke=\"#57e3e1\" stroke-linecap=\"round\" stroke-width=\"7\"></path><path d=\"M20 70H105\" stroke=\"#a9bdd2\" stroke-dasharray=\"3 4\" stroke-width=\"2\"></path><path d=\"M145 70Q170 18 195 70M155 70Q170 38 185 70\" fill=\"none\" stroke=\"#7ca8ff\" stroke-width=\"3\"></path><rect fill=\"#7ca8ff\" height=\"32\" rx=\"3\" width=\"12\" x=\"12\" y=\"54\"></rect><text fill=\"#a9bdd2\" font-size=\"9\" text-anchor=\"middle\" x=\"63\" y=\"96\">guiado</text><text fill=\"#a9bdd2\" font-size=\"9\" text-anchor=\"middle\" x=\"171\" y=\"96\">não guiado</text></svg>",
+      "definition": "Suporte físico pelo qual o sinal viaja. Pode ser guiado, como cabo de cobre ou fibra ótica, ou não guiado, como ondas de rádio no Wi-Fi.",
+      "comparison": ""
+    }
+  ]
+}

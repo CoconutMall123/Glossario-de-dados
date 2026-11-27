@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Glossário técnico ilustrado sobre as características físicas dos canais e os tipos de transmissão de dados em redes." name="description"/>
+<title>Dados em Rede — Glossário ilustrado</title>
+
+<link href="estilos.css" rel="stylesheet"/></head>
+<body>
+<header class="hero wrap">
+<div class="eyebrow">Redes de computadores · Guia visual</div>
+<h1>DADOS <span>EM REDE</span></h1>
+<p>Como é que a informação viaja? Explora as características físicas do canal e os diferentes modos de transmissão. Cada conceito tem uma explicação simples e um esquema visual.</p>
+<div class="chips"><span class="chip">16 conceitos essenciais</span><span class="chip">Exemplos visuais</span><span class="chip">Termos que se confundem</span></div>
+</header>
+<main class="wrap">
+<section class="signal">
+<div><h2>Da origem ao destino</h2><p>Os dados são convertidos em sinais elétricos, luminosos ou ondas de rádio. O canal transporta esses sinais e as suas condições podem alterar a mensagem recebida.</p></div>
+<svg aria-label="Esquema de um emissor a enviar um sinal por um canal até ao recetor" role="img" viewbox="0 0 520 110">
+<rect fill="#173c55" height="55" rx="12" stroke="#57e3e1" width="105" x="5" y="27"></rect><text fill="#edf5ff" font-size="12" text-anchor="middle" x="57" y="50">EMISSOR</text><text fill="#a9bdd2" font-size="10" text-anchor="middle" x="57" y="66">dados</text>
+<path d="M112 55 H400" stroke="#57e3e1" stroke-dasharray="5 5" stroke-width="2"></path><path d="M390 48 L402 55 L390 62" fill="none" stroke="#57e3e1" stroke-width="2"></path>
+<path d="M130 55 q10 -24 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="#7ca8ff" stroke-width="2.5"></path>
+<rect fill="#173c55" height="55" rx="12" stroke="#7ca8ff" width="110" x="405" y="27"></rect><text fill="#edf5ff" font-size="12" text-anchor="middle" x="460" y="50">RECETOR</text><text fill="#a9bdd2" font-size="10" text-anchor="middle" x="460" y="66">dados</text>
+<text fill="#a9bdd2" font-size="10" text-anchor="middle" x="260" y="99">CANAL DE COMUNICAÇÃO</text>
+</svg>
+</section>
+<div class="section-head"><div><h2>Glossário técnico ilustrado</h2><p>Pesquisa um termo ou filtra por tema.</p></div><div class="count" id="count">16 termos</div></div>
+<div class="tools"><input aria-label="Pesquisar termos" id="search" placeholder="Pesquisar: ex. atenuação, frequência…" type="search"/><select aria-label="Filtrar por categoria" id="filter"><option value="all">Todas as categorias</option><option value="Canal físico">Canal físico</option><option value="Qualidade do sinal">Qualidade do sinal</option><option value="Modo de transmissão">Modo de transmissão</option></select></div>
+<section aria-live="polite" class="grid" id="cards"></section>
+<p class="empty" id="empty">Não foram encontrados termos. Experimenta outra pesquisa.</p>
+<section class="compare-section">
+<h2>Não confundas estes conceitos</h2>
+<div class="compare-grid">
+<div class="compare-box"><h3>Atenuação ≠ Distorção</h3><p><strong>Atenuação:</strong> o sinal fica mais fraco, com menor amplitude. <strong>Distorção:</strong> a forma do sinal é alterada.</p></div>
+<div class="compare-box"><h3>Largura de banda ≠ Débito</h3><p><strong>Largura de banda:</strong> capacidade/faixa disponível no canal. <strong>Débito:</strong> quantidade de dados realmente transmitida por segundo.</p></div>
+<div class="compare-box"><h3>Latência ≠ Jitter</h3><p><strong>Latência:</strong> tempo de chegada. <strong>Jitter:</strong> variação desse tempo entre pacotes.</p></div>
+<div class="compare-box"><h3>Simplex ≠ Half-duplex ≠ Full-duplex</h3><p><strong>Simplex:</strong> só um sentido. <strong>Half:</strong> dois sentidos, alternadamente. <strong>Full:</strong> dois sentidos em simultâneo.</p></div>
+<div class="compare-box"><h3>Série ≠ Paralelo</h3><p><strong>Série:</strong> bits enviados um após outro. <strong>Paralelo:</strong> vários bits enviados ao mesmo tempo por linhas diferentes.</p></div>
+<div class="compare-box"><h3>Amplitude ≠ Frequência</h3><p><strong>Amplitude:</strong> altura da onda. <strong>Frequência:</strong> número de ciclos por segundo, medido em Hz.</p></div>
+</div>
+</section>
+<section class="takeaway"><h2>O que deves reter?</h2><p>A comunicação em rede depende tanto do modo como os dados são enviados como das condições do canal. A largura de banda e o débito influenciam a quantidade de dados; a latência e o jitter afetam o tempo de entrega; e a atenuação, a distorção e o ruído podem prejudicar o sinal. Escolher o tipo de transmissão adequado ajuda a tornar a comunicação mais eficiente e fiável.</p></section>
+</main>
+<footer class="footer"><div class="wrap">Recurso de estudo · Redes de computadores · Português (Portugal)<br/>Esquemas ilustrativos simplificados, criados para apoiar a compreensão dos conceitos.</div></footer>
+<script>
+const search=document.getElementById('search'),filter=document.getElementById('filter'),cards=[...document.querySelectorAll('.card')],count=document.getElementById('count'),empty=document.getElementById('empty');
+function update(){const q=search.value.toLocaleLowerCase('pt-PT').trim(),cat=filter.value;let n=0;cards.forEach(c=>{const ok=(cat==='all'||c.dataset.cat===cat)&&(c.innerText+' '+c.dataset.search).toLocaleLowerCase('pt-PT').includes(q);c.style.display=ok?'':'none';if(ok)n++});count.textContent=n+' '+(n===1?'termo':'termos');empty.style.display=n?'none':'block'}
+search.addEventListener('input',update);filter.addEventListener('change',update);
+
+document.querySelectorAll('.more-btn').forEach(button=>{
+  button.addEventListener('click',()=>{
+    const details=button.nextElementSibling;
+    const opening=details.hidden;
+    details.hidden=!opening;
+    button.setAttribute('aria-expanded',String(opening));
+    button.innerHTML=opening?'Menos informação <span aria-hidden="true">−</span>':'Mais informação <span aria-hidden="true">＋</span>';
+  });
+});
+
+</script>
+<script defer="True" src="javascript.js"></script></body>
+</html>

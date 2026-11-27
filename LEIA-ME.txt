@@ -1,0 +1,11 @@
+FICHEIROS DO GLOSSÁRIO — DADOS EM REDE
+
+Conteúdo da pasta:
+- index.html: estrutura da página.
+- estilos.css: aspeto visual e adaptação a ecrãs.
+- javascript.js: pesquisa, filtros e botões “Mais informação”.
+- dados.json: os 16 termos, definições, comparações e ilustrações.
+
+IMPORTANTE:
+Mantém os quatro ficheiros na mesma pasta. Para testar localmente, usa uma extensão/servidor local (por exemplo, Live Server no VS Code), porque o JavaScript carrega dados.json através de fetch.
+Para publicar, envia os quatro ficheiros juntos para o serviço de alojamento.
